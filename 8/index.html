@@ -2,8 +2,10 @@
 <div style="margin: 1em 0; text-align: center;">
   <label for="contest">Concours :</label>
   <select id="contest" style="font-size: 1em; padding: 5px;">
-    <option value="minesponts">Mines-Ponts</option>
     <option value="xens">X-ENS</option>
+    <option value="cmp">Mines-Ponts</option>
+    <option value="ccmt">CCMT</option>
+    <option value="ccs">CCS</option>
     <option value="ccinp">CCINP</option>
   </select>
 </div>
@@ -17,8 +19,10 @@
   }).addTo(map);
 
   const colors = {
-    minesponts: 'blue',
     xens: 'red',
+    cmp: 'blue',
+    ccmt: 'blue',
+    ccs: 'yellow',
     ccinp: 'green'
   };
 
@@ -42,7 +46,7 @@
           <img src="${school.image}" alt="${school.name}" style="width:100%; border-radius:6px; margin-bottom:6px;" />
           <strong>${school.name}</strong><br/>
           <a href="${school.link}" target="_blank">Site officiel</a><br/>
-          <em>Voies d'admission : ${school.voies}</em>
+          <em>Places : ${school.places}</em>
         </div>
       `;
 
@@ -51,7 +55,7 @@
     });
   }
 
-  fetch('data/ecoles.json')
+  fetch('ecoles.json')
     .then(res => res.json())
     .then(data => {
       const select = document.getElementById('contest');
