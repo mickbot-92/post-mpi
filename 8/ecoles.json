@@ -28,51 +28,68 @@
       },
       {
         "name": "ENSTA",
-        "lat": 48.8416,
-        "lon": 2.3454,
-        "link": "https://www.ensta-paris.fr/",
+        "lat": 48.710513,
+        "lon": 2.219437,
+        "link": "https://www.ensta.fr/campus/campus-paris-saclay",
         "image": "https://concoursminesponts.fr/wp-content/uploads/2025/10/logo-ENSTA-2.png",
-        "places": "MP, PC, PSI, PT"
+        "places": "14 + 1"
       },
       {
-        "name": "École des Mines de Paris",
+        "name": "TELECOM Paris",
+        "lat": 48.713111,
+        "lon": 2.199685,
+        "link": "https://www.telecom-paris.fr/",
+        "image": "https://concoursminesponts.fr/wp-content/uploads/2024/08/Logo_Telecom_ParisTech.png",
+        "places": "45 + 1"
+      },
+      {
+        "name": "MINES Paris",
         "lat": 48.8416,
         "lon": 2.3454,
         "link": "https://www.minesparis.psl.eu",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Ecole_des_Mines_de_Paris.jpg/320px-Ecole_des_Mines_de_Paris.jpg",
-        "places": "MP, PC, PSI, PT"
+        "image": "https://concoursminesponts.fr/wp-content/uploads/2024/08/Logo_de_Ecole_nationale_superieure_des_Mines_de_Paris-2.png",
+        "places": 5
       },
       {
-        "name": "École des Mines de Paris",
-        "lat": 48.8416,
-        "lon": 2.3454,
-        "link": "https://www.minesparis.psl.eu",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Ecole_des_Mines_de_Paris.jpg/320px-Ecole_des_Mines_de_Paris.jpg",
-        "places": "MP, PC, PSI, PT"
+        "name": "MINES Saint Étienne",
+        "lat": 45.422667,
+        "lon": 4.408876,
+        "link": "https://www.mines-stetienne.fr/",
+        "image": "https://concoursminesponts.fr/wp-content/uploads/2024/09/Logo-Mines-St-Etienne.png",
+        "places": 20
       },
       {
-        "name": "École des Mines de Paris",
-        "lat": 48.8416,
-        "lon": 2.3454,
-        "link": "https://www.minesparis.psl.eu",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Ecole_des_Mines_de_Paris.jpg/320px-Ecole_des_Mines_de_Paris.jpg",
-        "places": "MP, PC, PSI, PT"
+        "name": "MINES Nancy",
+        "lat": 48.673031,
+        "lon": 6.171773,
+        "link": "https://mines-nancy.univ-lorraine.fr/",
+        "image": "https://concoursminesponts.fr/wp-content/uploads/2024/09/Logo-Mines-Nancy.png",
+        "places": 12
       },
       {
-        "name": "École des Mines de Paris",
-        "lat": 48.8416,
-        "lon": 2.3454,
-        "link": "https://www.minesparis.psl.eu",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Ecole_des_Mines_de_Paris.jpg/320px-Ecole_des_Mines_de_Paris.jpg",
-        "places": "MP, PC, PSI, PT"
+        "name": "IMT Atlantique - Brest",
+        "lat": 48.3597,
+        "lon": -4.5705,
+        "link": "https://www.imt-atlantique.fr/fr",
+        "image": "https://concoursminesponts.fr/wp-content/uploads/2024/09/Logo-IMTA.png",
+        "places": 20
       },
       {
-        "name": "École des Mines de Paris",
-        "lat": 48.8416,
-        "lon": 2.3454,
-        "link": "https://www.minesparis.psl.eu",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Ecole_des_Mines_de_Paris.jpg/320px-Ecole_des_Mines_de_Paris.jpg",
-        "places": "MP, PC, PSI, PT"
+      {
+        "name": "IMT Atlantique - Nantes",
+        "lat": 47.2823,
+        "lon": -1.5195,
+        "link": "https://www.imt-atlantique.fr/fr",
+        "image": "https://concoursminesponts.fr/wp-content/uploads/2024/09/Logo-IMTA.png",
+        "places": 20
+      },
+      {
+        "name": "IMT Atlantique - Rennes",
+        "lat": 48.120101,
+        "lon": -1.628675,
+        "link": "https://www.imt-atlantique.fr/fr",
+        "image": "https://concoursminesponts.fr/wp-content/uploads/2024/09/Logo-IMTA.png",
+        "places": 20
       },
       {
         "name": "ENSAE",
@@ -80,7 +97,7 @@
         "lon": 2.20751,
         "link": "https://www.ensae.fr/",
         "image": "https://concoursminesponts.fr/wp-content/uploads/2024/09/Logo-ENSAE.png",
-        "places": "MP, PC, PSI, PT"
+        "places": 10
       }
     ],
     "ccmt": [
